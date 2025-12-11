@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Baker\'s Fever</string>
+    <string name="login">Login</string>
+    <string name="pre_order">Menu</string>
+    <string name="cake_detail">Cake Details</string>
+    <string name="cart">Cart</string>
+    <string name="orders">Orders</string>
+    <string name="admin_editor">Editor</string>
+    <string name="profile">Profile</string>
+    <string name="admin_report">Sales</string>
+    <string name="admin_add_category">Add Category</string>
+    <string name="admin_add_item">Add Item</string>
+    <string name="cake_1">Chocolate Banana</string>
+    <string name="cake_2">Mix Fruits Pudding</string>
+    <string name="cake_3">Purple Love</string>
+    <string name="cake_4">Mango Peach</string>
+    <string name="cake_5">Black Forest</string>
+    <string name="cake_6">Mexico Cheese</string>
+    <string name="about_us">Welcome to Baker’s Fever, established in 2020! We\'re your go-to destination for all things sweet. Explore our curated selection of cakes, pastries, and treats from top bakeries. Order with ease and join our community of dessert enthusiasts for exclusive deals and insider tips. Let\'s sweeten your moments together. Happy indulging!</string>
+    <string name="member">MemberShip</string>
+    <string name="register">Register</string>
+    <string name="about_us_title">About Us</string>
+    <string name="my_voucher">My Voucher</string>
+    <string name="claim_voucher">Claim Voucher</string>
+    <string name="admin_edit_category">Edit Category</string>
+    <string name="admin_edit_item">Edit Item</string>
+</resources>
